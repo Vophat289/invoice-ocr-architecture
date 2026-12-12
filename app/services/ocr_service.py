@@ -22,6 +22,12 @@ class OCRService:
         #chay OCR du doan
         result = self.ocr.predict(image_path)
         
+        #luu ocr 
+        output_dir = Path("exports/ocr_result")
+        output_dir.mkdir(parents=True, exist_ok=True)
+        
+        result[0].save_to_img(str(output_dir))
+        
         if not result:
             return {
                 "image": image.name,
