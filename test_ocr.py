@@ -5,7 +5,7 @@ from app.services.ocr_service import ocr_service
 
 
 def main():
-    image_path = "samples/testhd.jpeg"
+    image_path = "samples/hoadon2.jpeg"
 
     # Kiểm tra ảnh có tồn tại không
     if not Path(image_path).exists():
